@@ -133,6 +133,16 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm1q/proprietary/vendor/firmware/hpnv21g.bb7:$(TARGET_COPY_OUT_VENDOR)/firmware/hpnv21g.bb7 \
     vendor/samsung/dm1q/proprietary/vendor/firmware/hpnv21g.bb9:$(TARGET_COPY_OUT_VENDOR)/firmware/hpnv21g.bb9 \
     vendor/samsung/dm1q/proprietary/vendor/firmware/hpnv21g.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/hpnv21g.bin \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/CAMERA_ICP.b20 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/CAMERA_ICP.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/CAMERA_ICP.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/a740_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/a740_zap.b02 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/a740_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/a740_zap.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/a740_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/a740_zap.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/evass.b19 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/evass.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/evass.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/jp/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/jp/vpu30_4v.mbn \
     vendor/samsung/dm1q/proprietary/vendor/firmware/mfc/mfc_fw_flash.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc/mfc_fw_flash.bin \
     vendor/samsung/dm1q/proprietary/vendor/firmware/mfc/mfc_fw_flash_cps4038.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc/mfc_fw_flash_cps4038.bin \
     vendor/samsung/dm1q/proprietary/vendor/firmware/ois_mcu_stm32g_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ois_mcu_stm32g_fw.bin \
